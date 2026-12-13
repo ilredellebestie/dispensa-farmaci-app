@@ -1,13 +1,5 @@
 {
-  "name": "dispensa-farmaci",
-  "version": "1.0.0",
-  "private": true,
-  "dependencies": {
-    "@capacitor/android": "^8.0.0",
-    "@capacitor/core": "^8.0.0",
-    "@capacitor/local-notifications": "^8.0.0"
-  },
-  "devDependencies": {
-    "@capacitor/cli": "^8.0.0"
-  }
+  "appId": "it.alessandro.dispensafarmaci",
+  "appName": "Dispensa farmaci",
+  "webDir": "www"
 }
