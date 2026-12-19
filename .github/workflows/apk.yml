@@ -46,7 +46,7 @@ jobs:
       - name: Crea il progetto Android
         run: npx cap add android
 
-       - name: Applica l'icona
+      - name: Applica icona
         run: cp -r icon/res/. android/app/src/main/res/
 
       - name: Compila APK
